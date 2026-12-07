@@ -1,0 +1,10 @@
+{
+  "name": "game-house-bot",
+  "version": "1.0.0",
+  "description": "ربات مدیریت فارسی پاتوق گیمرها",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "test": "node test.js"
+  }
+}
